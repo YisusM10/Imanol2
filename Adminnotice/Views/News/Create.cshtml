@@ -1,0 +1,425 @@
+@model AdminNoticias.ViewModels.NewsCreateViewModel
+@{
+    ViewData["Title"] = "Crear Noticia";
+}
+
+<div class="row">
+    <div class="col-md-12">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h1><i class="bi bi-plus-circle"></i> Crear Nueva Noticia</h1>
+            <a asp-action="Index" class="btn btn-outline-secondary">
+                <i class="bi bi-arrow-left"></i> Volver al listado
+            </a>
+        </div>
+
+        @if (!ViewData.ModelState.IsValid)
+        {
+            <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                <i class="bi bi-exclamation-triangle"></i>
+                <strong>Error:</strong> Por favor corrige los errores del formulario antes de continuar.
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+        }
+
+        <div class="card shadow-sm">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">
+                    <i class="bi bi-newspaper"></i> Información de la Noticia
+                </h5>
+            </div>
+            <div class="card-body">
+                <form asp-action="Create" method="post" id="newsForm">
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                    <div class="row">
+                        <!-- Columna principal - Contenido -->
+                        <div class="col-md-8">
+                            <div class="mb-3">
+                                <label asp-for="Title" class="form-label fw-bold">
+                                    <i class="bi bi-type"></i> @Html.DisplayNameFor(m => m.Title)
+                                    <span class="text-danger">*</span>
+                                </label>
+                                <input asp-for="Title" class="form-control form-control-lg"
+                                       placeholder="Ingresa un título llamativo para tu noticia"
+                                       maxlength="255" id="titleInput" />
+                                <span asp-validation-for="Title" class="text-danger"></span>
+                                <div class="form-text">
+                                    <span id="titleCounter">0</span>/255 caracteres
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label asp-for="Summary" class="form-label fw-bold">
+                                    <i class="bi bi-card-text"></i> @Html.DisplayNameFor(m => m.Summary)
+                                    <span class="text-danger">*</span>
+                                </label>
+                                <textarea asp-for="Summary" class="form-control" rows="3"
+                                          placeholder="Escribe un resumen breve y atractivo de la noticia"
+                                          maxlength="500" id="summaryInput"></textarea>
+                                <span asp-validation-for="Summary" class="text-danger"></span>
+                                <div class="form-text">
+                                    <span id="summaryCounter">0</span>/500 caracteres
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label asp-for="Content" class="form-label fw-bold">
+                                    <i class="bi bi-file-text"></i> @Html.DisplayNameFor(m => m.Content)
+                                    <span class="text-danger">*</span>
+                                </label>
+                                <textarea asp-for="Content" class="form-control" rows="12"
+                                          placeholder="Desarrolla aquí el contenido completo de tu noticia. Puedes usar saltos de línea para organizar mejor el texto."
+                                          id="contentInput"></textarea>
+                                <span asp-validation-for="Content" class="text-danger"></span>
+                                <div class="form-text">
+                                    <i class="bi bi-info-circle"></i> Escribe el contenido completo de la noticia
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Columna lateral - Metadatos -->
+                        <div class="col-md-4">
+                            <div class="card bg-light">
+                                <div class="card-header">
+                                    <h6 class="mb-0"><i class="bi bi-gear"></i> Configuración</h6>
+                                </div>
+                                <div class="card-body">
+                                    <div class="mb-3">
+                                        <label asp-for="CategoryId" class="form-label fw-bold">
+                                            <i class="bi bi-tag"></i> @Html.DisplayNameFor(m => m.CategoryId)
+                                            <span class="text-danger">*</span>
+                                        </label>
+                                        <select asp-for="CategoryId" class="form-select" asp-items="ViewBag.CategoryId">
+                                            <option value="">-- Seleccionar Categoría --</option>
+                                        </select>
+                                        <span asp-validation-for="CategoryId" class="text-danger"></span>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label asp-for="CountryId" class="form-label fw-bold">
+                                            <i class="bi bi-globe"></i> @Html.DisplayNameFor(m => m.CountryId)
+                                            <span class="text-danger">*</span>
+                                        </label>
+                                        <select asp-for="CountryId" class="form-select" asp-items="ViewBag.CountryId">
+                                            <option value="">-- Seleccionar País --</option>
+                                        </select>
+                                        <span asp-validation-for="CountryId" class="text-danger"></span>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label asp-for="ImageUrl" class="form-label fw-bold">
+                                            <i class="bi bi-image"></i> @Html.DisplayNameFor(m => m.ImageUrl)
+                                        </label>
+                                        <input asp-for="ImageUrl" class="form-control"
+                                               placeholder="https://ejemplo.com/imagen.jpg"
+                                               id="imageUrlInput" />
+                                        <span asp-validation-for="ImageUrl" class="text-danger"></span>
+                                        <div class="form-text">
+                                            <small>URL de una imagen para ilustrar la noticia</small>
+                                        </div>
+                                    </div>
+
+                                    <!-- Preview de imagen -->
+                                    <div id="imagePreview" class="mb-3" style="display: none;">
+                                        <label class="form-label fw-bold">Vista previa:</label>
+                                        <img id="previewImg" class="img-fluid rounded" style="max-height: 150px;" />
+                                    </div>
+
+                                    <div class="mb-4">
+                                        <div class="form-check form-switch">
+                                            <input asp-for="IsPublished" class="form-check-input" role="switch" id="publishSwitch" />
+                                            <label asp-for="IsPublished" class="form-check-label fw-bold" for="publishSwitch">
+                                                <i class="bi bi-eye"></i> @Html.DisplayNameFor(m => m.IsPublished)
+                                            </label>
+                                        </div>
+                                        <div class="form-text">
+                                            <small id="publishText">La noticia se guardará como borrador</small>
+                                        </div>
+                                    </div>
+
+                                    <hr>
+
+                                    <div class="d-grid gap-2">
+                                        <button type="submit" class="btn btn-primary btn-lg" id="submitBtn">
+                                            <i class="bi bi-save"></i> Crear Noticia
+                                        </button>
+                                        <a asp-action="Index" class="btn btn-outline-secondary">
+                                            <i class="bi bi-x"></i> Cancelar
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card de ayuda -->
+                            <div class="card mt-3 border-info">
+                                <div class="card-header bg-info text-white">
+                                    <h6 class="mb-0"><i class="bi bi-lightbulb"></i> Consejos</h6>
+                                </div>
+                                <div class="card-body">
+                                    <ul class="list-unstyled mb-0">
+                                        <li class="mb-2">
+                                            <i class="bi bi-check-circle text-success"></i>
+                                            <small>Usa un título claro y atractivo</small>
+                                        </li>
+                                        <li class="mb-2">
+                                            <i class="bi bi-check-circle text-success"></i>
+                                            <small>El resumen debe captar la atención</small>
+                                        </li>
+                                        <li class="mb-2">
+                                            <i class="bi bi-check-circle text-success"></i>
+                                            <small>Estructura el contenido con párrafos</small>
+                                        </li>
+                                        <li>
+                                            <i class="bi bi-check-circle text-success"></i>
+                                            <small>Una buena imagen mejora el engagement</small>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <script>
+                $(document).ready(function() {
+            // Contador de caracteres para título
+            $('#titleInput').on('input', function() {
+                var length = $(this).val().length;
+                $('#titleCounter').text(length);
+
+                if (length > 200) {
+                    $('#titleCounter').addClass('text-warning');
+                } else {
+                    $('#titleCounter').removeClass('text-warning');
+                }
+            });
+
+            // Contador de caracteres para resumen
+            $('#summaryInput').on('input', function() {
+                var length = $(this).val().length;
+                $('#summaryCounter').text(length);
+
+                if (length > 400) {
+                    $('#summaryCounter').addClass('text-warning');
+                } else {
+                    $('#summaryCounter').removeClass('text-warning');
+                }
+            });
+
+            // Preview de imagen mejorado con manejo de errores
+            $('#imageUrlInput').on('input', function() {
+                var url = $(this).val().trim();
+                if (url && isValidUrl(url)) {
+                    // Crear una nueva imagen para probar si se puede cargar
+                    var testImg = new Image();
+                    testImg.onload = function() {
+                        $('#previewImg').attr('src', url);
+                        $('#imagePreview').show();
+                    };
+                    testImg.onerror = function() {
+                        $('#imagePreview').hide();
+                        showImageError('La imagen no se puede cargar desde esta URL');
+                    };
+                    testImg.src = url;
+                } else {
+                    $('#imagePreview').hide();
+                }
+            });
+
+            // Función para mostrar error de imagen
+            function showImageError(message) {
+                if ($('#imageError').length === 0) {
+                    $('#imageUrlInput').after('<div id="imageError" class="text-danger small mt-1"></div>');
+                }
+                $('#imageError').text(message).show();
+
+                setTimeout(function() {
+                    $('#imageError').fadeOut();
+                }, 3000);
+            }
+
+            // Cambio en el switch de publicación
+            $('#publishSwitch').on('change', function() {
+                if ($(this).is(':checked')) {
+                    $('#publishText').text('La noticia será publicada inmediatamente');
+                    $('#submitBtn').html('<i class="bi bi-upload"></i> Crear y Publicar');
+                } else {
+                    $('#publishText').text('La noticia se guardará como borrador');
+                    $('#submitBtn').html('<i class="bi bi-save"></i> Crear Noticia');
+                }
+            });
+
+            // Validación del formulario
+            $('#newsForm').on('submit', function(e) {
+                var isValid = true;
+                var errors = [];
+
+                // Validar título
+                if ($('#titleInput').val().trim() === '') {
+                    errors.push('El título es requerido');
+                    isValid = false;
+                }
+
+                // Validar resumen
+                if ($('#summaryInput').val().trim() === '') {
+                    errors.push('El resumen es requerido');
+                    isValid = false;
+                }
+
+                // Validar contenido
+                if ($('#contentInput').val().trim() === '') {
+                    errors.push('El contenido es requerido');
+                    isValid = false;
+                }
+
+                // Validar categoría
+                if ($('#CategoryId').val() === '') {
+                    errors.push('La categoría es requerida');
+                    isValid = false;
+                }
+
+                // Validar país
+                if ($('#CountryId').val() === '') {
+                    errors.push('El país es requerido');
+                    isValid = false;
+                }
+
+                // Validar URL de imagen si está presente
+                var imageUrl = $('#imageUrlInput').val().trim();
+                if (imageUrl && !isValidUrl(imageUrl)) {
+                    errors.push('La URL de imagen no es válida');
+                    isValid = false;
+                }
+
+                if (!isValid) {
+                    e.preventDefault();
+                    alert('Por favor completa todos los campos requeridos:\n\n' + errors.join('\n'));
+                    return false;
+                }
+
+                // Confirmar publicación
+                if ($('#publishSwitch').is(':checked')) {
+                    if (!confirm('¿Estás seguro de que deseas publicar esta noticia inmediatamente?')) {
+                        e.preventDefault();
+                        return false;
+                    }
+                }
+
+                // Cambiar texto del botón durante el envío
+                $('#submitBtn').html('<i class="bi bi-hourglass-split"></i> Creando...').prop('disabled', true);
+            });
+
+            // Función para validar URL mejorada
+            function isValidUrl(string) {
+                try {
+                    var url = new URL(string);
+                    // Verificar que sea HTTP o HTTPS
+                    return url.protocol === 'http:' || url.protocol === 'https:';
+                } catch (_) {
+                    return false;
+                }
+            }
+
+            // Auto-guardar en memoria (ya no localStorage por las restricciones)
+            var formDraft = {};
+
+            function autoSave() {
+                formDraft = {
+                    title: $('#titleInput').val(),
+                    summary: $('#summaryInput').val(),
+                    content: $('#contentInput').val(),
+                    imageUrl: $('#imageUrlInput').val(),
+                    categoryId: $('#CategoryId').val(),
+                    countryId: $('#CountryId').val(),
+                    isPublished: $('#publishSwitch').is(':checked')
+                };
+            }
+
+            // Guardar cada 30 segundos
+            setInterval(autoSave, 30000);
+
+            // Aviso si el usuario intenta salir con cambios sin guardar
+            var hasUnsavedChanges = false;
+
+            $('#newsForm input, #newsForm textarea, #newsForm select').on('change input', function() {
+                hasUnsavedChanges = true;
+            });
+
+            $('#newsForm').on('submit', function() {
+                hasUnsavedChanges = false;
+            });
+
+            $(window).on('beforeunload', function() {
+                if (hasUnsavedChanges) {
+                    return 'Tienes cambios sin guardar. ¿Estás seguro de que quieres salir?';
+                }
+            });
+
+            // Inicializar contadores al cargar la página
+            $('#titleInput').trigger('input');
+            $('#summaryInput').trigger('input');
+        });
+    </script>
+
+    <style>
+        .card {
+            border: none;
+            border-radius: 10px;
+        }
+
+        .card-header {
+            border-radius: 10px 10px 0 0 !important;
+        }
+
+        .form-control:focus, .form-select:focus {
+            border-color: #0d6efd;
+            box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+        }
+
+        .form-check-input:checked {
+            background-color: #198754;
+            border-color: #198754;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #0d6efd 0%, #0056b3 100%);
+            border: none;
+        }
+
+            .btn-primary:hover {
+                background: linear-gradient(135deg, #0056b3 0%, #004085 100%);
+                transform: translateY(-1px);
+                box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            }
+
+        .text-danger {
+            font-size: 0.875rem;
+        }
+
+        #imagePreview img {
+            border: 2px solid #dee2e6;
+            transition: all 0.3s ease;
+        }
+
+            #imagePreview img:hover {
+                border-color: #0d6efd;
+            }
+
+        .list-unstyled li {
+            transition: all 0.2s ease;
+        }
+
+            .list-unstyled li:hover {
+                transform: translateX(5px);
+            }
+    </style>
+}

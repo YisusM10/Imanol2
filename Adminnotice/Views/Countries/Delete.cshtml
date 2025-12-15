@@ -1,0 +1,86 @@
+@model AdminNoticias.Models.Country
+@{
+    ViewData["Title"] = "Eliminar País";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1><i class="bi bi-trash"></i> Eliminar País</h1>
+    <a asp-action="Index" class="btn btn-outline-secondary">
+        <i class="bi bi-arrow-left"></i> Volver
+    </a>
+</div>
+
+<div class="alert alert-danger" role="alert">
+    <i class="bi bi-exclamation-triangle"></i>
+    <strong>¡Atención!</strong> Estás a punto de eliminar este país. Esta acción no se puede deshacer.
+</div>
+
+<div class="row">
+    <div class="col-md-8">
+        <div class="card border-danger">
+            <div class="card-header bg-danger text-white">
+                <h5><i class="bi bi-info-circle"></i> Información del País a Eliminar</h5>
+            </div>
+            <div class="card-body">
+                <dl class="row">
+                    <dt class="col-sm-3">Nombre:</dt>
+                    <dd class="col-sm-9">@Model.Name</dd>
+
+                    <dt class="col-sm-3">Código:</dt>
+                    <dd class="col-sm-9">
+                        <span class="badge bg-secondary">@Model.Code</span>
+                    </dd>
+
+                    <dt class="col-sm-3">Estado:</dt>
+                    <dd class="col-sm-9">
+                        @if (Model.IsActive)
+                        {
+                            <span class="badge bg-success">Activo</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-secondary">Inactivo</span>
+                        }
+                    </dd>
+
+                    <dt class="col-sm-3">Noticias Asociadas:</dt>
+                    <dd class="col-sm-9">
+                        <span class="badge bg-info">@Model.News.Count</span>
+                        @if (Model.News.Any())
+                        {
+                            <br><small class="text-warning">
+                                <i class="bi bi-exclamation-triangle"></i>
+                                No se puede eliminar porque tiene noticias asociadas
+                            </small>
+                        }
+                    </dd>
+
+                    <dt class="col-sm-3">Fecha de Creación:</dt>
+                    <dd class="col-sm-9">@Model.CreatedAt.ToString("dd/MM/yyyy HH:mm")</dd>
+                </dl>
+
+                <form asp-action="Delete" method="post" class="mt-4">
+                    <input type="hidden" asp-for="Id" />
+                    <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                        @if (!Model.News.Any())
+                        {
+                            <button type="submit" class="btn btn-danger" 
+                                    onclick="return confirm('¿Estás seguro de que deseas eliminar este país?')">
+                                <i class="bi bi-trash"></i> Confirmar Eliminación
+                            </button>
+                        }
+                        else
+                        {
+                            <button type="button" class="btn btn-danger" disabled>
+                                <i class="bi bi-trash"></i> No se puede eliminar
+                            </button>
+                        }
+                        <a asp-action="Index" class="btn btn-outline-secondary">
+                            <i class="bi bi-x"></i> Cancelar
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

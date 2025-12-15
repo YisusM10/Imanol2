@@ -1,0 +1,950 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{116666F6-0848-4581-80E3-CE0B9F38DE8B}|ApiNotice\\ApiNotice.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\apinotice\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116666F6-0848-4581-80E3-CE0B9F38DE8B}|ApiNotice\\ApiNotice.csproj|solutionrelative:apinotice\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116666F6-0848-4581-80E3-CE0B9F38DE8B}|ApiNotice\\ApiNotice.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\apinotice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116666F6-0848-4581-80E3-CE0B9F38DE8B}|ApiNotice\\ApiNotice.csproj|solutionrelative:apinotice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\models\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\models\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\news\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\news\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\news\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\news\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\wwwroot\\lib\\bootstrap\\license||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\wwwroot\\lib\\bootstrap\\license||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\news\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\news\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\auth\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\auth\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\news\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\news\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\countries\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\countries\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\countries\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\countries\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\countries\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\countries\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\categories\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\categories\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\viewmodels\\categoryviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\viewmodels\\categoryviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\users\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\users\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\models\\viewmodels\\createuserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\models\\viewmodels\\createuserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\viewmodels\\usernewsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\viewmodels\\usernewsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116666F6-0848-4581-80E3-CE0B9F38DE8B}|ApiNotice\\ApiNotice.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\apinotice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{116666F6-0848-4581-80E3-CE0B9F38DE8B}|ApiNotice\\ApiNotice.csproj|solutionrelative:apinotice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\services\\newsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\services\\newsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\services\\countryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\services\\countryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\data\\newsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\data\\newsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\adminnotice\\controllers\\countriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541947E0-3B00-455B-B4ED-6EDE5EE6E26B}|Adminnotice\\AdminNoticias.csproj|solutionrelative:adminnotice\\controllers\\countriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116666F6-0848-4581-80E3-CE0B9F38DE8B}|ApiNotice\\ApiNotice.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\apinotice\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116666F6-0848-4581-80E3-CE0B9F38DE8B}|ApiNotice\\ApiNotice.csproj|solutionrelative:apinotice\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116666F6-0848-4581-80E3-CE0B9F38DE8B}|ApiNotice\\ApiNotice.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\apinotice\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116666F6-0848-4581-80E3-CE0B9F38DE8B}|ApiNotice\\ApiNotice.csproj|solutionrelative:apinotice\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116666F6-0848-4581-80E3-CE0B9F38DE8B}|ApiNotice\\ApiNotice.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\apinotice\\controllers\\countriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116666F6-0848-4581-80E3-CE0B9F38DE8B}|ApiNotice\\ApiNotice.csproj|solutionrelative:apinotice\\controllers\\countriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116666F6-0848-4581-80E3-CE0B9F38DE8B}|ApiNotice\\ApiNotice.csproj|c:\\users\\jesus\\source\\repos\\proyectofnoticias\\apinotice\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116666F6-0848-4581-80E3-CE0B9F38DE8B}|ApiNotice\\ApiNotice.csproj|solutionrelative:apinotice\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Adminnotice\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Adminnotice\\wwwroot\\css\\site.css",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAAAAEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-14T21:04:53.342Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LICENSE",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\wwwroot\\lib\\bootstrap\\LICENSE",
+              "RelativeDocumentMoniker": "Adminnotice\\wwwroot\\lib\\bootstrap\\LICENSE",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\wwwroot\\lib\\bootstrap\\LICENSE",
+              "RelativeToolTip": "Adminnotice\\wwwroot\\lib\\bootstrap\\LICENSE",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-14T22:30:16.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Program.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Program.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Program.cs",
+              "RelativeToolTip": "Adminnotice\\Program.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAAwEcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:48:24.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Countries\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\Countries\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Countries\\Delete.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\Countries\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T22:21:10.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Countries\\Details.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\Countries\\Details.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Countries\\Details.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\Countries\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T22:21:12.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\ApiNotice\\Program.cs",
+              "RelativeDocumentMoniker": "ApiNotice\\Program.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\ApiNotice\\Program.cs",
+              "RelativeToolTip": "ApiNotice\\Program.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAABgAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:24:52.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\Categories\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\Categories\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T22:21:03.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAKgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T22:21:04.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "News.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Models\\News.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Models\\News.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Models\\News.cs",
+              "RelativeToolTip": "Adminnotice\\Models\\News.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAcwC0AAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T23:37:34.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NewsController.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\ApiNotice\\Controllers\\NewsController.cs",
+              "RelativeDocumentMoniker": "ApiNotice\\Controllers\\NewsController.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\ApiNotice\\Controllers\\NewsController.cs",
+              "RelativeToolTip": "ApiNotice\\Controllers\\NewsController.cs",
+              "ViewState": "AQIAAFwAAAAAAAAAAAAIwHsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:23:08.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "bootstrap-reboot.css",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "RelativeDocumentMoniker": "Adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "RelativeToolTip": "Adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-14T22:30:13.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "bootstrap-grid.css",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeDocumentMoniker": "Adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeToolTip": "Adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-14T22:30:11.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAGwAAAAAAAAAAAAuwHkAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T04:24:22.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\News\\Index.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\News\\Index.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\News\\Index.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\News\\Index.cshtml",
+              "ViewState": "AQIAAIoAAAAAAAAAAAAwwA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T04:24:30.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Countries\\Create.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\Countries\\Create.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Countries\\Create.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\Countries\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T22:21:10.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\News\\Create.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\News\\Create.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\News\\Create.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\News\\Create.cshtml",
+              "ViewState": "AQIAAH8BAAAAAAAAAAAuwJUBAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T22:21:16.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "bootstrap.css",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeDocumentMoniker": "Adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeToolTip": "Adminnotice\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ViewState": "AQIAAHgAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-14T22:30:03.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\News\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\News\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\News\\Delete.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\News\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T22:21:17.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\News\\Details.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\News\\Details.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\News\\Details.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\News\\Details.cshtml",
+              "ViewState": "AQIAADMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T22:21:18.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Auth\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\Auth\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Auth\\AccessDenied.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\Auth\\AccessDenied.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T04:13:26.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC8BAABHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T04:13:29.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T04:24:21.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Categories\\Details.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\Categories\\Details.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Categories\\Details.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\Categories\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T22:21:01.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Categories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\Categories\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Categories\\Delete.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\Categories\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T22:21:00.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\Categories\\Create.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\Categories\\Create.cshtml",
+              "ViewState": "AQIAACwBAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T22:20:50.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ChangePassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Users\\ChangePassword.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\Users\\ChangePassword.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Users\\ChangePassword.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\Users\\ChangePassword.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T02:00:33.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Models\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "Adminnotice\\Models\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:20:37.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CreateUserViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Models\\ViewModels\\CreateUserViewModel.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Models\\ViewModels\\CreateUserViewModel.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Models\\ViewModels\\CreateUserViewModel.cs",
+              "RelativeToolTip": "Adminnotice\\Models\\ViewModels\\CreateUserViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:20:27.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Adminnotice\\Services\\IAuthService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:15:14.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Models\\Category.cs",
+              "RelativeToolTip": "Adminnotice\\Models\\Category.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:27:58.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CategoryViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\ViewModels\\CategoryViewModels.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\ViewModels\\CategoryViewModels.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\ViewModels\\CategoryViewModels.cs",
+              "RelativeToolTip": "Adminnotice\\ViewModels\\CategoryViewModels.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAmwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:28:17.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\Users\\Index.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\Users\\Index.cshtml",
+              "ViewState": "AQIAAD8AAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T20:28:23.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\_ViewImports.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T02:00:29.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Services\\IUserService.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Services\\IUserService.cs",
+              "RelativeToolTip": "Adminnotice\\Services\\IUserService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:15:02.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "Adminnotice\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:14:31.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UserNewsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\ViewModels\\UserNewsViewModel.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\ViewModels\\UserNewsViewModel.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\ViewModels\\UserNewsViewModel.cs",
+              "RelativeToolTip": "Adminnotice\\ViewModels\\UserNewsViewModel.cs",
+              "ViewState": "AQIAAJUAAAAAAAAAAAA8wKwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:54:59.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Models\\User.cs",
+              "RelativeToolTip": "Adminnotice\\Models\\User.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAgwDcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:54:25.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Adminnotice\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Adminnotice\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T03:51:58.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Adminnotice\\Models\\ErrorViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:51:14.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\appsettings.json",
+              "RelativeDocumentMoniker": "Adminnotice\\appsettings.json",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\appsettings.json",
+              "RelativeToolTip": "Adminnotice\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-12T03:47:36.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Services\\UserService.cs",
+              "RelativeToolTip": "Adminnotice\\Services\\UserService.cs",
+              "ViewState": "AQIAAGIAAAAAAAAAAAAuwIYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:47:08.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Services\\AuthService.cs",
+              "RelativeToolTip": "Adminnotice\\Services\\AuthService.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAIwEIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:47:05.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "NewsService.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Services\\NewsService.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Services\\NewsService.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Services\\NewsService.cs",
+              "RelativeToolTip": "Adminnotice\\Services\\NewsService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:47:01.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "CountryService.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Services\\CountryService.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Services\\CountryService.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Services\\CountryService.cs",
+              "RelativeToolTip": "Adminnotice\\Services\\CountryService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:46:58.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Adminnotice\\Services\\CategoryService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:46:54.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "NewsDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Data\\NewsDbContext.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Data\\NewsDbContext.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Data\\NewsDbContext.cs",
+              "RelativeToolTip": "Adminnotice\\Data\\NewsDbContext.cs",
+              "ViewState": "AQIAAC4AAAAAAAAAAAAcwAwAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:45:20.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Adminnotice\\Controllers\\UsersController.cs",
+              "ViewState": "AQIAADMAAAAAAAAAAAAuwB0BAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:44:39.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "NewsController.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Controllers\\NewsController.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Controllers\\NewsController.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Controllers\\NewsController.cs",
+              "RelativeToolTip": "Adminnotice\\Controllers\\NewsController.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:44:37.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Adminnotice\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:44:35.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CountriesController.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Controllers\\CountriesController.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Controllers\\CountriesController.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Controllers\\CountriesController.cs",
+              "RelativeToolTip": "Adminnotice\\Controllers\\CountriesController.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:44:33.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Adminnotice\\Controllers\\CategoriesController.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:44:31.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Adminnotice\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\Adminnotice\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Adminnotice\\Controllers\\AuthController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAHAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:44:25.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\ApiNotice\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiNotice\\appsettings.json",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\ApiNotice\\appsettings.json",
+              "RelativeToolTip": "ApiNotice\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-12T03:23:12.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\ApiNotice\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "ApiNotice\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\ApiNotice\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "ApiNotice\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:23:10.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\ApiNotice\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "ApiNotice\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\ApiNotice\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "ApiNotice\\Controllers\\UsersController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:23:09.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CountriesController.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\ApiNotice\\Controllers\\CountriesController.cs",
+              "RelativeDocumentMoniker": "ApiNotice\\Controllers\\CountriesController.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\ApiNotice\\Controllers\\CountriesController.cs",
+              "RelativeToolTip": "ApiNotice\\Controllers\\CountriesController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:23:06.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\ApiNotice\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "ApiNotice\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\jesus\\source\\repos\\ProyectoFNoticias\\ApiNotice\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "ApiNotice\\Controllers\\CategoriesController.cs",
+              "ViewState": "AQIAADEAAAAAAAAAAAAcwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:23:00.475Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

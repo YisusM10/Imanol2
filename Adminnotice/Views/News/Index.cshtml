@@ -1,0 +1,173 @@
+@model AdminNoticias.ViewModels.NewsIndexViewModel
+@{
+    ViewData["Title"] = "Gestión de Noticias";
+}
+
+<div class="row">
+    <div class="col-md-12">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h1><i class="bi bi-newspaper"></i> Gestión de Noticias</h1>
+            <a asp-action="Create" class="btn btn-primary">
+                <i class="bi bi-plus-circle"></i> Nueva Noticia
+            </a>
+        </div>
+
+        <!-- Barra de búsqueda -->
+        <div class="card mb-4">
+            <div class="card-body">
+                <form method="get" class="row g-3">
+                    <div class="col-md-10">
+                        <div class="input-group">
+                            <span class="input-group-text"><i class="bi bi-search"></i></span>
+                            <input type="text" name="search" class="form-control"
+                                   placeholder="Buscar por título, resumen o contenido..."
+                                   value="@Model.SearchTerm" />
+                        </div>
+                    </div>
+                    <div class="col-md-2">
+                        <button type="submit" class="btn btn-outline-primary w-100">Buscar</button>
+                    </div>
+                </form>
+                @if (!string.IsNullOrEmpty(Model.SearchTerm))
+                {
+                    <div class="mt-2">
+                        <small class="text-muted">
+                            Mostrando resultados para: <strong>@Model.SearchTerm</strong>
+                            <a asp-action="Index" class="ms-2 text-decoration-none">
+                                <i class="bi bi-x-circle"></i> Limpiar búsqueda
+                            </a>
+                        </small>
+                    </div>
+                }
+            </div>
+        </div>
+
+        @if (Model.News.Any())
+        {
+            <div class="row">
+                @foreach (var noticia in Model.News)
+                {
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="card h-100 shadow-sm">
+                            <!-- Imagen mejorada con manejo de errores -->
+                            <div class="image-container" style="height: 200px; background-color: #f8f9fa; position: relative; overflow: hidden;">
+                                @if (!string.IsNullOrEmpty(noticia.ImageUrl))
+                                {
+                                    <img src="@noticia.ImageUrl"
+                                         class="card-img-top image-news"
+                                         style="width: 100%; height: 100%; object-fit: cover;"
+                                         alt="@noticia.Title"
+                                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                                    <div class="image-placeholder d-flex align-items-center justify-content-center h-100" style="display: none;">
+                                        <div class="text-center text-muted">
+                                            <i class="bi bi-image display-4"></i>
+                                            <p class="mb-0">Imagen no disponible</p>
+                                        </div>
+                                    </div>
+                                }
+                                else
+                                {
+                                    <div class="image-placeholder d-flex align-items-center justify-content-center h-100">
+                                        <div class="text-center text-muted">
+                                            <i class="bi bi-image display-4"></i>
+                                            <p class="mb-0">Sin imagen</p>
+                                        </div>
+                                    </div>
+                                }
+                            </div>
+
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <span class="badge @(noticia.IsPublished ? "bg-success" : "bg-secondary")">
+                                        @(noticia.IsPublished ? "Publicada" : "Borrador")
+                                    </span>
+                                    <small class="text-muted">@noticia.CreatedAt.ToString("dd/MM/yyyy")</small>
+                                </div>
+
+                                <h5 class="card-title">@noticia.Title</h5>
+                                <p class="card-text text-muted small">@noticia.Summary</p>
+
+                                <div class="mt-auto">
+                                    <div class="row text-center mb-3">
+                                        <div class="col">
+                                            <small class="text-muted d-block">Categoría</small>
+                                            <span class="badge bg-info">@noticia.CategoryName</span>
+                                        </div>
+                                        <div class="col">
+                                            <small class="text-muted d-block">País</small>
+                                            <span class="badge bg-warning text-dark">@noticia.CountryName</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="btn-group w-100" role="group">
+                                        <a asp-action="Details" asp-route-id="@noticia.Id" class="btn btn-outline-info btn-sm" title="Ver detalles">
+                                            <i class="bi bi-eye"></i>
+                                        </a>
+                                        <a asp-action="Edit" asp-route-id="@noticia.Id" class="btn btn-outline-primary btn-sm" title="Editar">
+                                            <i class="bi bi-pencil"></i>
+                                        </a>
+                                        <form asp-action="TogglePublish" asp-route-id="@noticia.Id" method="post" class="d-inline">
+                                            @Html.AntiForgeryToken()
+                                            <button type="submit"
+                                                    class="btn btn-outline-@(noticia.IsPublished ? "warning" : "success") btn-sm"
+                                                    title="@(noticia.IsPublished ? "Despublicar" : "Publicar")"
+                                                    onclick="return confirm('@(noticia.IsPublished ? "¿Despublicar" : "¿Publicar") esta noticia?')">
+                                                <i class="bi bi-@(noticia.IsPublished ? "eye-slash" : "upload")"></i>
+                                            </button>
+                                        </form>
+                                        <a asp-action="Delete" asp-route-id="@noticia.Id" class="btn btn-outline-danger btn-sm" title="Eliminar">
+                                            <i class="bi bi-trash"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <div class="text-center py-5">
+                <i class="bi bi-newspaper display-1 text-muted"></i>
+                <h3 class="mt-3 text-muted">No hay noticias</h3>
+                <p class="text-muted">
+                    @if (!string.IsNullOrEmpty(Model.SearchTerm))
+                    {
+                        <span>No se encontraron noticias que coincidan con tu búsqueda.</span>
+                    }
+                    else
+                    {
+                        <span>Aún no has creado ninguna noticia.</span>
+                    }
+                </p>
+                <a asp-action="Create" class="btn btn-primary">
+                    <i class="bi bi-plus-circle"></i> Crear primera noticia
+                </a>
+            </div>
+        }
+    </div>
+</div>
+
+<style>
+    .image-news {
+        transition: transform 0.3s ease;
+    }
+
+        .image-news:hover {
+            transform: scale(1.05);
+        }
+
+    .image-container {
+        border-radius: calc(0.375rem - 1px) calc(0.375rem - 1px) 0 0;
+    }
+
+    .card {
+        transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+</style>

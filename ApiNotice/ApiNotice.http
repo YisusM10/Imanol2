@@ -1,0 +1,6 @@
+@ApiNotice_HostAddress = http://localhost:5067
+
+GET {{ApiNotice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

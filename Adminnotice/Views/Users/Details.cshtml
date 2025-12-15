@@ -1,0 +1,147 @@
+@model AdminNoticias.ViewModels.UserDetailsViewModel
+@{
+    ViewData["Title"] = "Detalles de Usuario";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1><i class="bi bi-person-circle"></i> Detalles de Usuario</h1>
+    <div>
+        <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">
+            <i class="bi bi-pencil"></i> Editar
+        </a>
+        <a asp-action="ChangePassword" asp-route-id="@Model.Id" class="btn btn-warning">
+            <i class="bi bi-key"></i> Cambiar Contraseña
+        </a>
+        <a asp-action="Index" class="btn btn-outline-secondary">
+            <i class="bi bi-arrow-left"></i> Volver
+        </a>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="bi bi-info-circle"></i> Información del Usuario</h5>
+            </div>
+            <div class="card-body">
+                <dl class="row">
+                    <dt class="col-sm-3">Nombre de Usuario:</dt>
+                    <dd class="col-sm-9">@Model.Username</dd>
+
+                    <dt class="col-sm-3">Nombre Completo:</dt>
+                    <dd class="col-sm-9">@Model.FullName</dd>
+
+                    <dt class="col-sm-3">Email:</dt>
+                    <dd class="col-sm-9">@Model.Email</dd>
+
+                    <dt class="col-sm-3">Rol:</dt>
+                    <dd class="col-sm-9">
+                        @if (Model.Role == "Administrator")
+                        {
+                            <span class="badge bg-danger">
+                                <i class="bi bi-shield-check"></i> Administrador
+                            </span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-primary">
+                                <i class="bi bi-pencil"></i> Editor
+                            </span>
+                        }
+                    </dd>
+
+                    <dt class="col-sm-3">Estado:</dt>
+                    <dd class="col-sm-9">
+                        @if (Model.IsActive)
+                        {
+                            <span class="badge bg-success">
+                                <i class="bi bi-check-circle"></i> Activo
+                            </span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-secondary">
+                                <i class="bi bi-x-circle"></i> Inactivo
+                            </span>
+                        }
+                    </dd>
+
+                    <dt class="col-sm-3">Fecha de Registro:</dt>
+                    <dd class="col-sm-9">@Model.CreatedAt.ToString("dd/MM/yyyy HH:mm")</dd>
+
+                    <dt class="col-sm-3">Última Actualización:</dt>
+                    <dd class="col-sm-9">@Model.UpdatedAt.ToString("dd/MM/yyyy HH:mm")</dd>
+
+                    <dt class="col-sm-3">Último Acceso:</dt>
+                    <dd class="col-sm-9">
+                        @if (Model.LastLoginAt.HasValue)
+                        {
+                            @Model.LastLoginAt.Value.ToString("dd/MM/yyyy HH:mm")
+                        }
+                        else
+                        {
+                            <em class="text-muted">Nunca ha iniciado sesión</em>
+                        }
+                    </dd>
+                </dl>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="bi bi-newspaper"></i> Noticias del Usuario</h5>
+            </div>
+            <div class="card-body">
+                @if (Model.News.Any())
+                {
+                    <p class="text-muted mb-3">Este usuario tiene <strong>@Model.News.Count</strong> noticias.</p>
+                    <div class="mb-3">
+                        <small class="text-muted">Estadísticas:</small>
+                        <ul class="list-unstyled mt-2">
+                            <li>
+                                <span class="badge bg-success">@Model.News.Count(n => n.IsPublished)</span>
+                                Publicadas
+                            </li>
+                            <li>
+                                <span class="badge bg-warning">@Model.News.Count(n => !n.IsPublished)</span>
+                                Borradores
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="list-group">
+                        @foreach (var noticia in Model.News.OrderByDescending(n => n.CreatedAt).Take(5))
+                        {
+                            <div class="list-group-item">
+                                <h6 class="mb-1">@noticia.Title</h6>
+                                <small class="text-muted">
+                                    @noticia.CreatedAt.ToString("dd/MM/yyyy")
+                                    @if (noticia.IsPublished)
+                                    {
+                                        <span class="badge bg-success ms-1">Publicada</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-warning ms-1">Borrador</span>
+                                    }
+                                </small>
+                            </div>
+                        }
+                        @if (Model.News.Count > 5)
+                        {
+                            <div class="list-group-item text-center">
+                                <small class="text-muted">Y @(Model.News.Count - 5) más...</small>
+                            </div>
+                        }
+                    </div>
+                }
+                else
+                {
+                    <p class="text-muted">Este usuario no ha creado noticias aún.</p>
+                }
+            </div>
+        </div>
+    </div>
+</div>

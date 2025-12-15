@@ -1,0 +1,324 @@
+@model AdminNoticias.ViewModels.CategoryCreateViewModel
+@{
+    ViewData["Title"] = "Crear Categoría";
+}
+
+<div class="container-fluid">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+
+            @* Mostrar errores de debugging si existen *@
+            @if (TempData["ModelStateErrors"] != null)
+            {
+                <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                    <i class="fas fa-exclamation-triangle me-2"></i>
+                    <strong>Errores de validación:</strong><br />
+                    @TempData["ModelStateErrors"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            }
+
+            @if (TempData["TechnicalError"] != null)
+            {
+                <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                    <i class="fas fa-bug me-2"></i>
+                    <strong>Error técnico (Development):</strong><br />
+                    <pre style="font-size: 0.8em;">@TempData["TechnicalError"]</pre>
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            }
+
+            <div class="card border-0 shadow-sm">
+                <div class="card-header bg-primary text-white">
+                    <div class="d-flex align-items-center">
+                        <i class="fas fa-plus-circle me-2"></i>
+                        <h4 class="mb-0">Crear Nueva Categoría</h4>
+                    </div>
+                </div>
+                <div class="card-body p-4">
+                    <form asp-action="Create" method="post" id="categoryForm" novalidate>
+                        @Html.AntiForgeryToken()
+
+                        @* Mostrar todos los errores de validación *@
+                        @if (!ViewData.ModelState.IsValid)
+                        {
+                            <div class="alert alert-danger" role="alert">
+                                <h6><i class="fas fa-exclamation-circle me-2"></i>Por favor corrija los siguientes errores:</h6>
+                                <ul class="mb-0">
+                                    @foreach (var modelError in ViewData.ModelState)
+                                    {
+                                        foreach (var error in modelError.Value.Errors)
+                                        {
+                                            <li>@(string.IsNullOrEmpty(modelError.Key) ? error.ErrorMessage : $"{modelError.Key}: {error.ErrorMessage}")</li>
+                                        }
+                                    }
+                                </ul>
+                            </div>
+                        }
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label asp-for="Name" class="form-label fw-semibold">
+                                        <i class="fas fa-tag me-1"></i>@Html.DisplayNameFor(model => model.Name) <span class="text-danger">*</span>
+                                    </label>
+                                    <input asp-for="Name" class="form-control @(ViewData.ModelState["Name"]?.Errors.Count > 0 ? "is-invalid" : "")"
+                                           placeholder="Ingrese el nombre de la categoría"
+                                           maxlength="100"
+                                           required />
+                                    <span asp-validation-for="Name" class="invalid-feedback"></span>
+                                    <div class="form-text">
+                                        <span id="nameCounter">@(Model?.Name?.Length ?? 0)</span>/100 caracteres
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold">
+                                        <i class="fas fa-toggle-on me-1"></i>Estado
+                                    </label>
+                                    <div class="form-check form-switch">
+                                        <input type="hidden" asp-for="IsActive" value="false" />
+                                        <input asp-for="IsActive" class="form-check-input" type="checkbox" role="switch" value="true" />
+                                        <label asp-for="IsActive" class="form-check-label">
+                                            Categoría activa
+                                        </label>
+                                    </div>
+                                    <div class="form-text">
+                                        Las categorías inactivas no aparecerán en el formulario de noticias
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="Description" class="form-label fw-semibold">
+                                <i class="fas fa-align-left me-1"></i>@Html.DisplayNameFor(model => model.Description)
+                            </label>
+                            <textarea asp-for="Description"
+                                      class="form-control @(ViewData.ModelState["Description"]?.Errors.Count > 0 ? "is-invalid" : "")"
+                                      rows="4"
+                                      placeholder="Descripción opcional de la categoría"
+                                      maxlength="500"></textarea>
+                            <span asp-validation-for="Description" class="invalid-feedback"></span>
+                            <div class="form-text">
+                                <span id="descriptionCounter">@(Model?.Description?.Length ?? 0)</span>/500 caracteres
+                            </div>
+                        </div>
+
+                        @* Debug: Mostrar valores actuales del modelo *@
+                        <div class="card bg-light mb-3" style="display: none;" id="debugInfo">
+                            <div class="card-header">
+                                <h6 class="mb-0">Debug Info</h6>
+                            </div>
+                            <div class="card-body">
+                                <small>
+                                    <strong>Nombre:</strong> <span id="debugName">@(Model?.Name ?? "NULL")</span><br />
+                                    <strong>Descripción:</strong> <span id="debugDescription">@(Model?.Description ?? "NULL")</span><br />
+                                    <strong>IsActive:</strong> <span id="debugIsActive">@(Model?.IsActive ?? false)</span><br />
+                                    <strong>ModelState.IsValid:</strong> @ViewData.ModelState.IsValid
+                                </small>
+                            </div>
+                        </div>
+
+                        <div class="d-flex justify-content-between">
+                            <a asp-action="Index" class="btn btn-outline-secondary">
+                                <i class="fas fa-arrow-left me-2"></i>Volver a la Lista
+                            </a>
+                            <div>
+                                <button type="button" class="btn btn-outline-info me-2" id="toggleDebug">
+                                    <i class="fas fa-bug me-2"></i>Debug
+                                </button>
+                                <button type="button" class="btn btn-outline-primary me-2" id="previewBtn">
+                                    <i class="fas fa-eye me-2"></i>Vista Previa
+                                </button>
+                                <button type="submit" class="btn btn-primary" id="submitBtn">
+                                    <i class="fas fa-save me-2"></i>Crear Categoría
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Vista Previa -->
+            <div class="card border-0 shadow-sm mt-4" id="previewCard" style="display: none;">
+                <div class="card-header bg-info text-white">
+                    <h5 class="mb-0">
+                        <i class="fas fa-eye me-2"></i>Vista Previa
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div>
+                            <h5 id="previewName" class="mb-2"></h5>
+                            <p id="previewDescription" class="text-muted mb-2"></p>
+                            <span id="previewStatus" class="badge"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function() {
+            // Toggle debug info
+            $('#toggleDebug').click(function() {
+                $('#debugInfo').toggle();
+                updateDebugInfo();
+            });
+
+            function updateDebugInfo() {
+                $('#debugName').text($('#Name').val() || 'NULL');
+                $('#debugDescription').text($('#Description').val() || 'NULL');
+                $('#debugIsActive').text($('#IsActive').is(':checked'));
+            }
+
+            // Contadores de caracteres
+            function updateCounter(inputSelector, counterSelector) {
+                $(counterSelector).text($(inputSelector).val().length);
+            }
+
+            $('#Name').on('input', function() {
+                updateCounter('#Name', '#nameCounter');
+                updatePreview();
+                updateDebugInfo();
+
+                // Remover clase de error cuando el usuario escriba
+                $(this).removeClass('is-invalid');
+            });
+
+            $('#Description').on('input', function() {
+                updateCounter('#Description', '#descriptionCounter');
+                updatePreview();
+                updateDebugInfo();
+
+                // Remover clase de error cuando el usuario escriba
+                $(this).removeClass('is-invalid');
+            });
+
+            $('#IsActive').on('change', function() {
+                updatePreview();
+                updateDebugInfo();
+            });
+
+            // Vista previa
+            $('#previewBtn').click(function() {
+                $('#previewCard').toggle();
+                updatePreview();
+            });
+
+            function updatePreview() {
+                const name = $('#Name').val() || 'Nombre de la categoría';
+                const description = $('#Description').val() || 'Sin descripción';
+                const isActive = $('#IsActive').is(':checked');
+
+                $('#previewName').text(name);
+                $('#previewDescription').text(description);
+
+                const statusBadge = $('#previewStatus');
+                if (isActive) {
+                    statusBadge.removeClass('bg-warning').addClass('bg-success').html('<i class="fas fa-check me-1"></i>Activa');
+                } else {
+                    statusBadge.removeClass('bg-success').addClass('bg-warning').html('<i class="fas fa-pause me-1"></i>Inactiva');
+                }
+            }
+
+            // Validación antes del envío
+            $('#categoryForm').on('submit', function(e) {
+                console.log('Enviando formulario...');
+
+                var isValid = true;
+                var name = $('#Name').val().trim();
+
+                // Limpiar errores previos
+                $('.is-invalid').removeClass('is-invalid');
+
+                // Validar nombre obligatorio
+                if (!name) {
+                    $('#Name').addClass('is-invalid');
+                    isValid = false;
+                    console.log('Error: Nombre es obligatorio');
+                }
+
+                if (name.length > 100) {
+                    $('#Name').addClass('is-invalid');
+                    isValid = false;
+                    console.log('Error: Nombre demasiado largo');
+                }
+
+                var description = $('#Description').val();
+                if (description && description.length > 500) {
+                    $('#Description').addClass('is-invalid');
+                    isValid = false;
+                    console.log('Error: Descripción demasiado larga');
+                }
+
+                if (!isValid) {
+                    e.preventDefault();
+                    console.log('Formulario no válido, enviado cancelado');
+                    return false;
+                }
+
+                // Deshabilitar botón para evitar doble envío
+                $('#submitBtn').prop('disabled', true).html('<i class="fas fa-spinner fa-spin me-2"></i>Creando...');
+
+                console.log('Formulario válido, enviando...');
+                return true;
+            });
+
+            // Auto-guardado en localStorage
+            function saveToLocalStorage() {
+                try {
+                    const formData = {
+                        name: $('#Name').val(),
+                        description: $('#Description').val(),
+                        isActive: $('#IsActive').is(':checked')
+                    };
+                    localStorage.setItem('categoryCreateForm', JSON.stringify(formData));
+                } catch (e) {
+                    console.error('Error saving to localStorage:', e);
+                }
+            }
+
+            function loadFromLocalStorage() {
+                const saved = localStorage.getItem('categoryCreateForm');
+                if (saved) {
+                    try {
+                        const data = JSON.parse(saved);
+                        $('#Name').val(data.name || '');
+                        $('#Description').val(data.description || '');
+                        $('#IsActive').prop('checked', data.isActive || false);
+                        updateCounter('#Name', '#nameCounter');
+                        updateCounter('#Description', '#descriptionCounter');
+                    } catch (e) {
+                        console.error('Error loading from localStorage:', e);
+                        localStorage.removeItem('categoryCreateForm');
+                    }
+                }
+            }
+
+            // Solo cargar de localStorage si no hay datos del modelo (no hay errores de validación)
+            @if (ViewData.ModelState.IsValid)
+            {
+                    <text>loadFromLocalStorage();</text>
+            }
+
+            // Guardar cambios
+            $('#Name, #Description').on('input', saveToLocalStorage);
+            $('#IsActive').on('change', saveToLocalStorage);
+
+            // Limpiar localStorage al enviar exitosamente
+            $('#categoryForm').on('submit', function() {
+                localStorage.removeItem('categoryCreateForm');
+            });
+
+            // Inicializar contadores
+            updateCounter('#Name', '#nameCounter');
+            updateCounter('#Description', '#descriptionCounter');
+        });
+    </script>
+}

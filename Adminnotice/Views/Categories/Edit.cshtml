@@ -1,0 +1,131 @@
+@model AdminNoticias.ViewModels.CategoryEditViewModel
+@{
+    ViewData["Title"] = "Editar Categoría";
+}
+
+<div class="container-fluid">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card border-0 shadow-sm">
+                <div class="card-header bg-warning text-dark">
+                    <div class="d-flex align-items-center">
+                        <i class="fas fa-edit me-2"></i>
+                        <h4 class="mb-0">Editar Categoría</h4>
+                    </div>
+                </div>
+                <div class="card-body p-4">
+                    <form asp-action="Edit" method="post">
+                        <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+                        <input asp-for="Id" type="hidden" />
+                        <input asp-for="CreatedAt" type="hidden" />
+                        <input asp-for="UpdatedAt" type="hidden" />
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label asp-for="Name" class="form-label fw-semibold">
+                                        <i class="fas fa-tag me-1"></i>@Html.DisplayNameFor(model => model.Name)
+                                    </label>
+                                    <input asp-for="Name" class="form-control" placeholder="Ingrese el nombre de la categoría" maxlength="100" />
+                                    <span asp-validation-for="Name" class="text-danger"></span>
+                                    <div class="form-text">
+                                        <span id="nameCounter">0</span>/100 caracteres
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold">
+                                        <i class="fas fa-toggle-on me-1"></i>Estado
+                                    </label>
+                                    <div class="form-check form-switch">
+                                        <input asp-for="IsActive" class="form-check-input" type="checkbox" role="switch" />
+                                        <label asp-for="IsActive" class="form-check-label">
+                                            Categoría activa
+                                        </label>
+                                    </div>
+                                    <div class="form-text">
+                                        Las categorías inactivas no aparecerán en el formulario de noticias
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="Description" class="form-label fw-semibold">
+                                <i class="fas fa-align-left me-1"></i>@Html.DisplayNameFor(model => model.Description)
+                            </label>
+                            <textarea asp-for="Description" class="form-control" rows="4"
+                                      placeholder="Descripción opcional de la categoría" maxlength="500"></textarea>
+                            <span asp-validation-for="Description" class="text-danger"></span>
+                            <div class="form-text">
+                                <span id="descriptionCounter">0</span>/500 caracteres
+                            </div>
+                        </div>
+
+                        <!-- Información de fechas -->
+                        <div class="row mb-4">
+                            <div class="col-md-6">
+                                <div class="card bg-light">
+                                    <div class="card-body py-2">
+                                        <small class="text-muted">
+                                            <i class="fas fa-calendar-plus me-1"></i>
+                                            <strong>Creada:</strong> @Model.CreatedAt.ToString("dd/MM/yyyy HH:mm")
+                                        </small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card bg-light">
+                                    <div class="card-body py-2">
+                                        <small class="text-muted">
+                                            <i class="fas fa-calendar-edit me-1"></i>
+                                            <strong>Última actualización:</strong> @Model.UpdatedAt.ToString("dd/MM/yyyy HH:mm")
+                                        </small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="d-flex justify-content-between">
+                            <a asp-action="Index" class="btn btn-outline-secondary">
+                                <i class="fas fa-arrow-left me-2"></i>Volver a la Lista
+                            </a>
+                            <div>
+                                <a asp-action="Details" asp-route-id="@Model.Id" class="btn btn-outline-info me-2">
+                                    <i class="fas fa-eye me-2"></i>Ver Detalles
+                                </a>
+                                <button type="submit" class="btn btn-warning">
+                                    <i class="fas fa-save me-2"></i>Guardar Cambios
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function() {
+            // Contadores de caracteres
+            function updateCounter(input, counter) {
+                $(counter).text($(input).val().length);
+            }
+
+            $('#Name').on('input', function() {
+                updateCounter(this, '#nameCounter');
+            });
+
+            $('#Description').on('input', function() {
+                updateCounter(this, '#descriptionCounter');
+            });
+
+            // Inicializar contadores
+            updateCounter('#Name', '#nameCounter');
+            updateCounter('#Description', '#descriptionCounter');
+        });
+    </script>
+}

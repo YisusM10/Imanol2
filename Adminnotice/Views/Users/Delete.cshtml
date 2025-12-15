@@ -1,0 +1,151 @@
+@model AdminNoticias.ViewModels.DeleteUserViewModel
+@{
+    ViewData["Title"] = "Eliminar Usuario";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1><i class="bi bi-trash"></i> Eliminar Usuario</h1>
+    <a asp-action="Index" class="btn btn-outline-secondary">
+        <i class="bi bi-arrow-left"></i> Volver
+    </a>
+</div>
+
+<div class="alert alert-danger" role="alert">
+    <i class="bi bi-exclamation-triangle"></i>
+    <strong>¡Atención!</strong> Estás a punto de eliminar este usuario. Esta acción no se puede deshacer.
+</div>
+
+<div class="row">
+    <div class="col-md-8">
+        <div class="card border-danger">
+            <div class="card-header bg-danger text-white">
+                <h5><i class="bi bi-info-circle"></i> Información del Usuario a Eliminar</h5>
+            </div>
+            <div class="card-body">
+                <dl class="row">
+                    <dt class="col-sm-3">Nombre de Usuario:</dt>
+                    <dd class="col-sm-9">@Model.Username</dd>
+
+                    <dt class="col-sm-3">Nombre Completo:</dt>
+                    <dd class="col-sm-9">@Model.FullName</dd>
+
+                    <dt class="col-sm-3">Email:</dt>
+                    <dd class="col-sm-9">@Model.Email</dd>
+
+                    <dt class="col-sm-3">Rol:</dt>
+                    <dd class="col-sm-9">
+                        @if (Model.Role == "Administrator")
+                        {
+                            <span class="badge bg-danger">Administrador</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-primary">Editor</span>
+                        }
+                    </dd>
+
+                    <dt class="col-sm-3">Estado:</dt>
+                    <dd class="col-sm-9">
+                        @if (Model.IsActive)
+                        {
+                            <span class="badge bg-success">Activo</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-secondary">Inactivo</span>
+                        }
+                    </dd>
+
+                    <dt class="col-sm-3">Noticias Asociadas:</dt>
+                    <dd class="col-sm-9">
+                        <span class="badge bg-info">@Model.NewsCount</span>
+                        @if (!Model.CanDelete)
+                        {
+                            <br>
+                        
+                            <small class="text-warning">
+                                <i class="bi bi-exclamation-triangle"></i>
+                                No se puede eliminar porque tiene noticias asociadas
+                            </small>
+                        }
+                    </dd>
+
+                    <dt class="col-sm-3">Fecha de Registro:</dt>
+                    <dd class="col-sm-9">@Model.CreatedAt.ToString("dd/MM/yyyy HH:mm")</dd>
+
+                    <dt class="col-sm-3">Último Acceso:</dt>
+                    <dd class="col-sm-9">
+                        @if (Model.LastLoginAt.HasValue)
+                        {
+                            @Model.LastLoginAt.Value.ToString("dd/MM/yyyy HH:mm")
+                        }
+                        else
+                        {
+                            <em class="text-muted">Nunca</em>
+                        }
+                    </dd>
+                </dl>
+
+                <form asp-action="Delete" method="post" class="mt-4">
+                    <input type="hidden" asp-for="Id" />
+                    <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                        @if (Model.CanDelete)
+                        {
+                            <button type="submit" class="btn btn-danger"
+                                    onclick="return confirm('¿Estás seguro de que deseas eliminar este usuario?')">
+                                <i class="bi bi-trash"></i> Confirmar Eliminación
+                            </button>
+                        }
+                        else
+                        {
+                            <button type="button" class="btn btn-danger" disabled>
+                                <i class="bi bi-trash"></i> No se puede eliminar
+                            </button>
+                        }
+                        <a asp-action="Index" class="btn btn-outline-secondary">
+                            <i class="bi bi-x"></i> Cancelar
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    @if (Model.News.Any())
+    {
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <h6><i class="bi bi-newspaper"></i> Noticias Asociadas</h6>
+                </div>
+                <div class="card-body">
+                    <div class="list-group">
+                        @foreach (var noticia in Model.News.OrderByDescending(n => n.CreatedAt).Take(5))
+                        {
+                            <div class="list-group-item">
+                                <h6 class="mb-1">@noticia.Title</h6>
+                                <small class="text-muted">
+                                    @noticia.CreatedAt.ToString("dd/MM/yyyy")
+                                    @if (noticia.IsPublished)
+                                    {
+                                        <span class="badge bg-success ms-1">Publicada</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-warning ms-1">Borrador</span>
+                                    }
+                                </small>
+                            </div>
+                        }
+                        @if (Model.News.Count > 5)
+                        {
+                            <div class="list-group-item text-center">
+                                <small class="text-muted">Y @(Model.News.Count - 5) más...</small>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>

@@ -1,0 +1,197 @@
+@model AdminNoticias.ViewModels.NewsEditViewModel
+@{
+    ViewData["Title"] = "Editar Noticia";
+}
+
+<div class="row">
+    <div class="col-md-12">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h1><i class="bi bi-pencil-square"></i> Editar Noticia</h1>
+            <a asp-action="Index" class="btn btn-outline-secondary">
+                <i class="bi bi-arrow-left"></i> Volver al listado
+            </a>
+        </div>
+
+        @if (!ViewData.ModelState.IsValid)
+        {
+            <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                <i class="bi bi-exclamation-triangle"></i>
+                <strong>Error:</strong> Por favor corrige los errores del formulario antes de continuar.
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+        }
+
+        <div class="card shadow-sm">
+            <div class="card-header bg-warning text-dark">
+                <h5 class="mb-0">
+                    <i class="bi bi-newspaper"></i> Editar Información de la Noticia
+                </h5>
+            </div>
+            <div class="card-body">
+                <form asp-action="Edit" method="post" id="newsForm">
+                    <input asp-for="Id" type="hidden" />
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                    <div class="row">
+                        <!-- Columna principal - Contenido -->
+                        <div class="col-md-8">
+                            <div class="mb-3">
+                                <label asp-for="Title" class="form-label fw-bold">
+                                    <i class="bi bi-type"></i> @Html.DisplayNameFor(m => m.Title)
+                                    <span class="text-danger">*</span>
+                                </label>
+                                <input asp-for="Title" class="form-control form-control-lg"
+                                       placeholder="Ingresa un título llamativo para tu noticia"
+                                       maxlength="255" id="titleInput" />
+                                <span asp-validation-for="Title" class="text-danger"></span>
+                                <div class="form-text">
+                                    <span id="titleCounter">0</span>/255 caracteres
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label asp-for="Summary" class="form-label fw-bold">
+                                    <i class="bi bi-card-text"></i> @Html.DisplayNameFor(m => m.Summary)
+                                    <span class="text-danger">*</span>
+                                </label>
+                                <textarea asp-for="Summary" class="form-control" rows="3"
+                                          placeholder="Escribe un resumen breve y atractivo de la noticia"
+                                          maxlength="500" id="summaryInput"></textarea>
+                                <span asp-validation-for="Summary" class="text-danger"></span>
+                                <div class="form-text">
+                                    <span id="summaryCounter">0</span>/500 caracteres
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label asp-for="Content" class="form-label fw-bold">
+                                    <i class="bi bi-file-text"></i> @Html.DisplayNameFor(m => m.Content)
+                                    <span class="text-danger">*</span>
+                                </label>
+                                <textarea asp-for="Content" class="form-control" rows="12"
+                                          placeholder="Desarrolla aquí el contenido completo de tu noticia."
+                                          id="contentInput"></textarea>
+                                <span asp-validation-for="Content" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <!-- Columna lateral - Metadatos -->
+                        <div class="col-md-4">
+                            <div class="card bg-light">
+                                <div class="card-header">
+                                    <h6 class="mb-0"><i class="bi bi-gear"></i> Configuración</h6>
+                                </div>
+                                <div class="card-body">
+                                    <div class="mb-3">
+                                        <label asp-for="CategoryId" class="form-label fw-bold">
+                                            <i class="bi bi-tag"></i> @Html.DisplayNameFor(m => m.CategoryId)
+                                            <span class="text-danger">*</span>
+                                        </label>
+                                        <select asp-for="CategoryId" class="form-select" asp-items="ViewBag.CategoryId">
+                                            <option value="">-- Seleccionar Categoría --</option>
+                                        </select>
+                                        <span asp-validation-for="CategoryId" class="text-danger"></span>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label asp-for="CountryId" class="form-label fw-bold">
+                                            <i class="bi bi-globe"></i> @Html.DisplayNameFor(m => m.CountryId)
+                                            <span class="text-danger">*</span>
+                                        </label>
+                                        <select asp-for="CountryId" class="form-select" asp-items="ViewBag.CountryId">
+                                            <option value="">-- Seleccionar País --</option>
+                                        </select>
+                                        <span asp-validation-for="CountryId" class="text-danger"></span>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label asp-for="ImageUrl" class="form-label fw-bold">
+                                            <i class="bi bi-image"></i> @Html.DisplayNameFor(m => m.ImageUrl)
+                                        </label>
+                                        <input asp-for="ImageUrl" class="form-control"
+                                               placeholder="https://ejemplo.com/imagen.jpg"
+                                               id="imageUrlInput" />
+                                        <span asp-validation-for="ImageUrl" class="text-danger"></span>
+                                    </div>
+
+                                    <!-- Preview de imagen -->
+                                    <div id="imagePreview" class="mb-3" style="display: none;">
+                                        <label class="form-label fw-bold">Vista previa:</label>
+                                        <img id="previewImg" class="img-fluid rounded" style="max-height: 150px;" />
+                                    </div>
+
+                                    <div class="mb-4">
+                                        <div class="form-check form-switch">
+                                            <input asp-for="IsPublished" class="form-check-input" role="switch" id="publishSwitch" />
+                                            <label asp-for="IsPublished" class="form-check-label fw-bold" for="publishSwitch">
+                                                <i class="bi bi-eye"></i> @Html.DisplayNameFor(m => m.IsPublished)
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <hr>
+
+                                    <div class="d-grid gap-2">
+                                        <button type="submit" class="btn btn-warning btn-lg" id="submitBtn">
+                                            <i class="bi bi-save"></i> Actualizar Noticia
+                                        </button>
+                                        <a asp-action="Index" class="btn btn-outline-secondary">
+                                            <i class="bi bi-x"></i> Cancelar
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <script>
+        $(document).ready(function() {
+            // Initialize character counters
+            $('#titleInput').trigger('input');
+            $('#summaryInput').trigger('input');
+
+            // Contador de caracteres para título
+            $('#titleInput').on('input', function() {
+                var length = $(this).val().length;
+                $('#titleCounter').text(length);
+            });
+
+            // Contador de caracteres para resumen
+            $('#summaryInput').on('input', function() {
+                var length = $(this).val().length;
+                $('#summaryCounter').text(length);
+            });
+
+            // Preview de imagen
+            $('#imageUrlInput').on('input', function() {
+                var url = $(this).val().trim();
+                if (url && isValidUrl(url)) {
+                    $('#previewImg').attr('src', url);
+                    $('#imagePreview').show();
+                } else {
+                    $('#imagePreview').hide();
+                }
+            }).trigger('input');
+
+            // Función para validar URL
+            function isValidUrl(string) {
+                try {
+                    new URL(string);
+                    return true;
+                } catch (_) {
+                    return false;
+                }
+            }
+        });
+    </script>
+}
